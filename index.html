@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        div {
+            right: 30px;
+            border: 3px solid black;
+        }
+
+        div.absolute {
+            position: absolute;
+            left: 50px;
+            border: 3px solid rgb(207, 92, 111);
+        }
+
+        div.relative {
+            position: relative;
+            left: 100px;
+            border: 3px solid rgb(241, 241, 176);
+        }
+
+        div.fixed {
+            position: fixed;
+            top: 0;
+            right: 20px;
+            width: 300px;
+            border: 3px solid rgb(91, 186, 245);
+        }
+
+        div.sticky {
+            position: sticky;
+            top: 1px;
+            left: 20px;
+            width: 100px;
+            border: 3px solid rgb(238, 177, 65);
+        }
+    </style>
+</head>
+
+<body>
+    <!--Change the position to show the difference
+        static
+        relative
+        fixed
+        absolute
+        sticky -->
+    <h2>Manreets Project</h2>
+    <div>
+        Hello
+    </div>
+    <div> class="sticky">
+        My Name is Manreet
+    </div>
+    <div class="relative">
+        This is my project
+        <div class="absolute">
+            Have a good day!
+        </div>
+    </div>
+    <div class="fixed">
+        Div with fixed position property
+    </div>
+
+
+</body>
+
+</html>
